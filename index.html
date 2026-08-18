@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="referrer" content="no-referrer" />
+<title>CarbSync | Diabetes Management Portal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --primary: #005096; /* Mayo clinic style deep blue */
+  --primary-hover: #003c71;
+  --secondary: #009688; /* Teal accent */
+  --bg-color: #f8f9fa;
+  --text-main: #212529;
+  --text-muted: #6c757d;
+  --border: #dee2e6;
+  --white: #ffffff;
+  --danger: #dc3545;
+  --warning: #ffc107;
+  --success: #28a745;
+  
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 6px rgba(0,0,0,0.05);
+  
+  --container-width: 1200px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+/* TOP NAVIGATION */
+.navbar {
+  background-color: var(--white);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: var(--shadow-sm);
+}
+.nav-container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+}
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+.brand-logo {
+  width: 32px;
+  height: 32px;
+  background-color: var(--primary);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  font-weight: 700;
+  font-size: 18px;
+}
+.brand-text {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--primary);
+  letter-spacing: -0.5px;
+}
+.nav-menu {
+  display: flex;
+  gap: 32px;
+  height: 100%;
+}
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  color: var(--text-main);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+  height: 100%;
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.nav-link:hover { color: var(--primary); }
+.nav-link.active {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+}
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+.user-avatar {
+  width: 36px;
+  height: 36px;
+  background-color: #e9ecef;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+.user-info { display: flex; flex-direction: column; }
+.user-name { font-weight: 600; font-size: 14px; }
+.user-type { font-size: 11px; color: var(--text-muted); }
+
+/* HERO SECTION (Mayo Clinic Style) */
+.page-hero {
+  background-color: var(--primary);
+  color: var(--white);
+  padding: 40px 0;
+  margin-bottom: 30px;
+}
+.hero-container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.hero-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.hero-subtitle {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* MAIN CONTENT CONTAINER */
+.main-container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 20px 60px;
+}
+.page-section { display: none; }
+.page-section.active { display: block; animation: fadeIn 0.3s ease; }
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+/* CARDS & GRIDS */
+.grid-row { display: grid; gap: 24px; }
+.col-2 { grid-template-columns: 1fr 1fr; }
+.col-3 { grid-template-columns: repeat(3, 1fr); }
+.col-4 { grid-template-columns: repeat(4, 1fr); }
+.layout-sidebar { grid-template-columns: 2fr 1fr; }
+
+.card {
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+}
+.card-header {
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+/* BADGES & BUTTONS */
+.badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.badge-danger { background-color: #f8d7da; color: #721c24; }
+.badge-success { background-color: #d4edda; color: #155724; }
+.badge-warning { background-color: #fff3cd; color: #856404; }
+.badge-primary { background-color: #cce5ff; color: #004085; }
+
+.btn {
+  display: inline-block;
+  font-weight: 500;
+  text-align: center;
+  border: 1px solid transparent;
+  padding: 10px 20px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: inherit;
+}
+.btn-primary {
+  color: var(--white);
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+.btn-primary:hover {
+  background-color: var(--primary-hover);
+  border-color: var(--primary-hover);
+}
+.btn-outline {
+  color: var(--primary);
+  background-color: transparent;
+  border-color: var(--primary);
+}
+.btn-outline:hover {
+  background-color: var(--primary);
+  color: var(--white);
+}
+.btn-block { display: block; width: 100%; }
+
+/* DASHBOARD SPECIFIC */
+.metric-large {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--text-main);
+  margin-bottom: 4px;
+}
+.metric-label { color: var(--text-muted); font-size: 13px; }
+
+.cgm-banner {
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--primary);
+  padding: 16px 24px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: var(--shadow-sm);
+}
+.cgm-info { display: flex; align-items: center; gap: 24px; }
+
+.alert-box {
+  padding: 16px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  border: 1px solid transparent;
+}
+.alert-warning {
+  background-color: #fff3cd;
+  border-color: #ffeeba;
+  color: #856404;
+}
+
+.data-list { list-style: none; }
+.data-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+.data-item:last-child { border-bottom: none; padding-bottom: 0; }
+.data-label { font-weight: 500; }
+.data-value { color: var(--text-muted); }
+
+/* SEARCH BAR (PharmEasy style) */
+.search-container {
+  max-width: 800px;
+  margin: 0 auto 40px;
+}
+.search-wrapper {
+  display: flex;
+  background: var(--white);
+  border: 1px solid #ced4da;
+  border-radius: 30px;
+  padding: 5px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  align-items: center;
+}
+.camera-btn {
+  background: transparent;
+  border: none;
+  color: var(--primary);
+  padding: 0 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s;
+}
+.camera-btn:hover { opacity: 0.7; }
+.search-input {
+  flex: 1;
+  border: none;
+  padding: 12px 10px;
+  font-size: 15px;
+  outline: none;
+  font-family: inherit;
+}
+.search-btn {
+  background-color: var(--secondary);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.search-btn:hover { background-color: #00796b; }
+
+/* QUICK LOG NUMPAD */
+.numpad-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  max-width: 300px;
+  margin: 0 auto;
+}
+.num-btn {
+  background-color: #f8f9fa;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px 0;
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.num-btn:hover { background-color: #e2e6ea; }
+.num-btn.num-confirm { background-color: var(--primary); color: white; border-color: var(--primary); }
+
+.selector-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 20px; }
+.selector-item {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.selector-item.selected {
+  border-color: var(--primary);
+  background-color: #e9f0f7;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+/* MEAL CARDS (PharmEasy Category style) */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 40px;
+}
+.category-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.category-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--secondary);
+}
+.category-icon {
+  width: 64px;
+  height: 64px;
+  background-color: #e9ecef;
+  border-radius: 50%;
+  margin: 0 auto 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: var(--primary);
+}
+.category-title { font-weight: 600; margin-bottom: 4px; }
+.category-desc { font-size: 12px; color: var(--text-muted); }
+
+/* CHART & TRENDS */
+.chart-container {
+  height: 300px;
+  width: 100%;
+  margin-top: 20px;
+}
+.table-simple {
+  width: 100%;
+  border-collapse: collapse;
+}
+.table-simple th, .table-simple td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+.table-simple th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+</style>
+</head>
+<body>
+
+<!-- TOP NAVIGATION -->
+<header class="navbar">
+  <div class="nav-container">
+    <a href="#" class="nav-brand" onclick="navigate('dashboard')">
+      <div class="brand-logo">CS</div>
+      <div class="brand-text">CarbSync</div>
+    </a>
+    
+    <nav class="nav-menu">
+      <a class="nav-link active" data-target="dashboard" onclick="navigate('dashboard')">Dashboard</a>
+      <a class="nav-link" data-target="quicklog" onclick="navigate('quicklog')">Log Entry</a>
+      <a class="nav-link" data-target="mealcarbs" onclick="navigate('mealcarbs')">Food Database</a>
+      <a class="nav-link" data-target="correction" onclick="navigate('correction')">Emergency Care</a>
+      <a class="nav-link" data-target="trends" onclick="navigate('trends')">Reports & Trends</a>
+    </nav>
+    
+    <div class="nav-right">
+      <div style="cursor:pointer; color:var(--text-muted);">
+        <!-- SVG Bell Icon -->
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+      </div>
+      <div class="user-profile">
+        <div class="user-info" style="text-align:right;">
+          <div class="user-name">Hello, Priya</div>
+          <div class="user-type">Patient ID: 89342</div>
+        </div>
+        <div class="user-avatar">PS</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+<div class="page-hero">
+  <div class="hero-container">
+    <h1 class="hero-title" id="hero-title">Patient Dashboard</h1>
+    <p class="hero-subtitle" id="hero-subtitle">Overview of your glucose metrics and daily logs.</p>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<main class="main-container">
+  
+  <!-- DASHBOARD -->
+  <section class="page-section active" id="dashboard">
+    
+    <div class="cgm-banner">
+      <div class="cgm-info">
+        <div>
+          <div style="font-size:12px; font-weight:600; color:var(--text-muted); text-transform:uppercase; letter-spacing:1px; margin-bottom:4px;">Continuous Glucose Monitor</div>
+          <div style="display:flex; align-items:baseline; gap:8px;">
+            <span style="font-size:42px; font-weight:700; line-height:1;">78</span>
+            <span style="font-size:16px; color:var(--text-muted);">mg/dL</span>
+          </div>
+        </div>
+        <div style="padding-left:24px; border-left:1px solid var(--border);">
+          <div style="font-weight:600; color:var(--warning); display:flex; align-items:center; gap:6px;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="5" x2="5" y2="19"></line><polyline points="19 14 19 5 10 5"></polyline></svg>
+            Falling Trend
+          </div>
+          <div style="font-size:12px; color:var(--text-muted); margin-top:4px;">Last updated: Just now</div>
+        </div>
+      </div>
+      <button class="btn btn-primary" onclick="navigate('quicklog')">Log New Reading</button>
+    </div>
+
+    <div class="grid-row layout-sidebar">
+      <!-- Left Column -->
+      <div>
+        <div class="alert-box alert-warning">
+          <strong>Clinical Alert:</strong> Algorithm detects a risk of hypoglycemia (low glucose) in approximately 40 minutes based on recent downward trend. Consider consuming 15g of fast-acting carbohydrates.
+        </div>
+        
+        <div class="grid-row col-2">
+          <div class="card">
+            <div class="card-header"><h3 class="card-title">Daily Statistics</h3></div>
+            <div class="metric-large">71<span style="font-size:24px">%</span></div>
+            <div class="metric-label">Time in Target Range (70-180 mg/dL)</div>
+            <div style="margin-top:20px;">
+              <ul class="data-list">
+                <li class="data-item"><span class="data-label">Average Glucose</span><span class="data-value">104 mg/dL</span></li>
+                <li class="data-item"><span class="data-label">Estimated HbA1c</span><span class="data-value">5.8%</span></li>
+                <li class="data-item"><span class="data-label">Total Daily Insulin</span><span class="data-value">18 Units</span></li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="card">
+            <div class="card-header"><h3 class="card-title">Recent Logs</h3></div>
+            <ul class="data-list">
+              <li class="data-item">
+                <div>
+                  <div class="data-label">Rajma Chawal (Meal)</div>
+                  <div style="font-size:12px; color:var(--text-muted);">64g Carbs • 4 Units Bolus</div>
+                </div>
+                <div class="data-value" style="font-size:12px;">2h ago</div>
+              </li>
+              <li class="data-item">
+                <div>
+                  <div class="data-label">Walking (Activity)</div>
+                  <div style="font-size:12px; color:var(--text-muted);">Moderate Intensity</div>
+                </div>
+                <div class="data-value" style="font-size:12px;">3h ago</div>
+              </li>
+              <li class="data-item">
+                <div>
+                  <div class="data-label">Blood Glucose Reading</div>
+                  <div style="font-size:12px; color:var(--text-muted);">Manual Entry</div>
+                </div>
+                <div class="data-value" style="font-weight:600; color:var(--text-main);">112 mg/dL</div>
+              </li>
+            </ul>
+            <button class="btn btn-outline btn-block" style="margin-top:16px;" onclick="navigate('trends')">View Full History</button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Right Column -->
+      <div>
+        <div class="card">
+          <div class="card-header"><h3 class="card-title">Care Provider Insights</h3></div>
+          <div style="font-size:14px; line-height:1.6; color:var(--text-main);">
+            <p style="margin-bottom:12px;"><strong>Automated Pattern Recognition:</strong></p>
+            <p style="margin-bottom:16px; color:var(--text-muted);">Your glucose levels consistently show a decline 30-45 minutes post evening cardiovascular exercise. </p>
+            <p style="margin-bottom:16px; padding:12px; background-color:#e8f4f8; border-radius:6px; border-left:3px solid var(--primary);">
+              <strong>Recommendation:</strong> Pre-emptively consume 10-15g of complex carbohydrates prior to evening exercise to maintain euglycemia.
+            </p>
+          </div>
+          <button class="btn btn-outline btn-block">Acknowledge Insight</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK LOG -->
+  <section class="page-section" id="quicklog">
+    <div class="card" style="max-width:800px; margin:0 auto;">
+      <div class="card-header" style="justify-content:center;">
+        <h2 style="font-size:24px; font-weight:600;">Log Health Data</h2>
+      </div>
+      
+      <div class="grid-row col-2" style="margin-top:24px;">
+        <!-- Left: Numpad -->
+        <div>
+          <div style="text-align:center; margin-bottom:24px;">
+            <div style="font-size:13px; font-weight:600; color:var(--text-muted); text-transform:uppercase; margin-bottom:8px;">Blood Glucose (mg/dL)</div>
+            <div id="numpad-display" style="font-size:56px; font-weight:700; line-height:1; color:var(--primary); height:60px;">78</div>
+          </div>
+          
+          <div class="numpad-grid">
+            <button class="num-btn" onclick="np('1')">1</button>
+            <button class="num-btn" onclick="np('2')">2</button>
+            <button class="num-btn" onclick="np('3')">3</button>
+            <button class="num-btn" onclick="np('4')">4</button>
+            <button class="num-btn" onclick="np('5')">5</button>
+            <button class="num-btn" onclick="np('6')">6</button>
+            <button class="num-btn" onclick="np('7')">7</button>
+            <button class="num-btn" onclick="np('8')">8</button>
+            <button class="num-btn" onclick="np('9')">9</button>
+            <button class="num-btn" onclick="np('del')" style="color:var(--text-muted);">Del</button>
+            <button class="num-btn" onclick="np('0')">0</button>
+            <button class="num-btn" style="visibility:hidden;"></button>
+          </div>
+        </div>
+        
+        <!-- Right: Context -->
+        <div style="border-left:1px solid var(--border); padding-left:24px;">
+          
+          <div style="margin-bottom:24px;">
+            <label style="display:block; font-weight:600; margin-bottom:10px;">Insulin Administered</label>
+            <div class="selector-grid" style="grid-template-columns: repeat(3, 1fr);">
+              <div class="selector-item" onclick="selectItem(this, 'insulin')">2 Units</div>
+              <div class="selector-item selected" onclick="selectItem(this, 'insulin')">4 Units</div>
+              <div class="selector-item" onclick="selectItem(this, 'insulin')">6 Units</div>
+              <div class="selector-item" onclick="selectItem(this, 'insulin')">8 Units</div>
+              <div class="selector-item" onclick="selectItem(this, 'insulin')" style="grid-column: span 2;">Custom Dose</div>
+            </div>
+          </div>
+          
+          <div style="margin-bottom:24px;">
+            <label style="display:block; font-weight:600; margin-bottom:10px;">Meal Context</label>
+            <div class="selector-grid" style="grid-template-columns: 1fr;">
+              <div class="selector-item selected" onclick="selectItem(this, 'meal')" style="text-align:left; display:flex; justify-content:space-between;">
+                <span>Rajma Chawal (Recent)</span>
+                <span style="color:var(--text-muted);">64g Carbs</span>
+              </div>
+              <div class="selector-item" onclick="selectItem(this, 'meal')" style="text-align:left; display:flex; justify-content:space-between;">
+                <span>Dal Tadka Roti</span>
+                <span style="color:var(--text-muted);">48g Carbs</span>
+              </div>
+            </div>
+            <a href="#" style="font-size:13px; color:var(--primary); text-decoration:none;" onclick="navigate('mealcarbs')">+ Search Food Database</a>
+          </div>
+          
+          <button class="btn btn-primary btn-block" id="log-submit-btn" style="padding:14px; font-size:16px; margin-top:40px;" onclick="submitLog()">Save Clinical Entry</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEAL CARBS (Food DB) -->
+  <section class="page-section" id="mealcarbs">
+    
+    <div style="text-align:center; margin-bottom:30px;">
+      <h2 style="font-size:28px; margin-bottom:16px;">What food are you logging today?</h2>
+      <div class="search-container">
+        <div class="search-wrapper">
+          <button class="camera-btn" title="Upload food photo" onclick="document.getElementById('food-upload').click()">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+          </button>
+          <input type="text" class="search-input" placeholder="Search for ingredients, dishes, or barcode..." value="Rajma Chawal">
+          <button class="search-btn">Search Database</button>
+        </div>
+      </div>
+      <input type="file" id="food-upload" accept="image/*" style="display:none;" onchange="handleImageUpload(event)">
+    </div>
+
+    <div class="category-grid">
+      <div class="category-card" style="border-color:var(--secondary); box-shadow:var(--shadow-md);">
+        <img src="/images/rajma.jpg" alt="Rajma Chawal" class="category-icon" style="object-fit: cover; background-color: transparent;">
+        <div class="category-title">Rajma Chawal</div>
+        <div class="category-desc">North Indian • 64g Carbs</div>
+      </div>
+      <div class="category-card">
+        <img src="/images/dal.jpg" alt="Dal Tadka Roti" class="category-icon" style="object-fit: cover; background-color: transparent;">
+        <div class="category-title">Dal Tadka Roti</div>
+        <div class="category-desc">North Indian • 48g Carbs</div>
+      </div>
+      <div class="category-card">
+        <img src="/images/poha.jpg" alt="Poha" class="category-icon" style="object-fit: cover; background-color: transparent;">
+        <div class="category-title">Poha</div>
+        <div class="category-desc">Breakfast • 36g Carbs</div>
+      </div>
+      <div class="category-card">
+        <img src="/images/idli.jpg" alt="Idli Sambar" class="category-icon" style="object-fit: cover; background-color: transparent;">
+        <div class="category-title">Idli Sambar</div>
+        <div class="category-desc">South Indian • 42g Carbs</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h3 class="card-title">Nutritional Breakdown: Rajma Chawal</h3>
+        <button class="btn btn-outline">Add to Log</button>
+      </div>
+      
+      <div class="grid-row layout-sidebar">
+        <div>
+          <table class="table-simple">
+            <thead>
+              <tr>
+                <th>Component</th>
+                <th>Glycemic Index</th>
+                <th>Amount</th>
+                <th style="text-align:right;">Carbohydrates</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Rajma Dal (Red kidney beans)</td>
+                <td><span class="badge badge-success">Low GI</span></td>
+                <td>1 Katori (150g)</td>
+                <td style="text-align:right; font-weight:600;">22g</td>
+              </tr>
+              <tr>
+                <td>Basmati Rice (Steamed)</td>
+                <td><span class="badge badge-warning">Medium GI</span></td>
+                <td>1 Cup (180g)</td>
+                <td style="text-align:right; font-weight:600;">38g</td>
+              </tr>
+              <tr>
+                <td>Onion-Lemon Salad</td>
+                <td><span class="badge badge-success">Low GI</span></td>
+                <td>1 Side (50g)</td>
+                <td style="text-align:right; font-weight:600;">4g</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        
+        <div style="background-color:#f8f9fa; border-radius:8px; padding:20px; border:1px solid var(--border);">
+          <div style="font-size:13px; color:var(--text-muted); text-transform:uppercase; font-weight:600; margin-bottom:8px;">Total Carbohydrates</div>
+          <div style="font-size:36px; font-weight:700; color:var(--primary); margin-bottom:24px; line-height:1;">64<span style="font-size:16px; font-weight:400; color:var(--text-main);">g</span></div>
+          
+          <hr style="border:0; border-top:1px solid var(--border); margin-bottom:24px;">
+          
+          <div style="font-size:13px; color:var(--text-muted); text-transform:uppercase; font-weight:600; margin-bottom:8px;">Clinical Bolus Suggestion</div>
+          <div style="font-size:24px; font-weight:700; color:var(--text-main); margin-bottom:8px;">4.3 Units</div>
+          <div style="font-size:12px; color:var(--text-muted); line-height:1.5;">
+            Calculated using Insulin-to-Carb Ratio (ICR) of 1:15 and Correction Factor (ISF) based on current BG 78 mg/dL.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CORRECTION -->
+  <section class="page-section" id="correction">
+    <div class="grid-row col-2">
+      <div class="card" style="border-top:4px solid var(--danger);">
+        <div style="text-align:center; padding:20px 0;">
+          <div style="width:64px; height:64px; background-color:#f8d7da; color:var(--danger); border-radius:50%; display:flex; align-items:center; justify-content:center; margin:0 auto 20px;">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+          </div>
+          <h2 style="font-size:24px; font-weight:700; margin-bottom:12px;">Hypoglycemia Protocol</h2>
+          <p style="color:var(--text-muted); font-size:15px; max-width:80%; margin:0 auto 30px;">
+            Your glucose is dropping. Please consume 15g of fast-acting carbohydrates immediately. Do not administer insulin.
+          </p>
+          
+          <div style="background-color:#f8f9fa; border:1px solid var(--border); border-radius:8px; padding:24px; margin-bottom:30px; text-align:left;">
+            <h4 style="font-size:14px; font-weight:600; margin-bottom:16px; text-transform:uppercase; color:var(--text-muted);">Recommended Options (15g Carbs)</h4>
+            <ul class="data-list">
+              <li class="data-item"><span class="data-label">Orange Juice</span><span class="data-value">4 oz (120 ml)</span></li>
+              <li class="data-item"><span class="data-label">Glucose Tablets</span><span class="data-value">3 - 4 tablets</span></li>
+              <li class="data-item"><span class="data-label">Regular Soda</span><span class="data-value">4 oz (1/2 cup)</span></li>
+            </ul>
+          </div>
+          
+          <button class="btn btn-primary btn-block" style="padding:14px; font-size:16px;" id="rescue-btn" onclick="rescueLog()">Acknowledge & Start Timer</button>
+        </div>
+      </div>
+      
+      <div>
+        <div class="card" style="margin-bottom:24px; text-align:center; padding:40px 24px;">
+          <div style="font-size:14px; font-weight:600; color:var(--text-muted); text-transform:uppercase; margin-bottom:20px;">Protocol Wait Timer</div>
+          <div style="font-size:64px; font-weight:700; color:var(--primary); line-height:1; margin-bottom:10px; font-variant-numeric: tabular-nums;" id="protocol-timer">15:00</div>
+          <p style="color:var(--text-muted);">Wait 15 minutes before retesting blood glucose.</p>
+        </div>
+        
+        <div class="card">
+          <div class="card-header"><h3 class="card-title">Live Sensor Reading</h3></div>
+          <div style="display:flex; align-items:center; gap:20px;">
+            <div style="font-size:48px; font-weight:700; color:var(--danger); line-height:1;">63</div>
+            <div>
+              <div style="font-weight:600;">mg/dL</div>
+              <div style="font-size:12px; color:var(--danger); display:flex; align-items:center; gap:4px; margin-top:4px;">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><polyline points="19 12 12 19 5 12"></polyline></svg>
+                Dropping
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRENDS -->
+  <section class="page-section" id="trends">
+    <div class="card">
+      <div class="card-header">
+        <h3 class="card-title">Glucose Trends (7-Day Report)</h3>
+        <button class="btn btn-outline">Export PDF</button>
+      </div>
+      
+      <div class="chart-container">
+        <!-- Canvas for the chart -->
+        <canvas id="clinical-chart"></canvas>
+      </div>
+      
+      <div style="margin-top:40px;">
+        <h4 style="font-size:16px; font-weight:600; margin-bottom:16px;">Daily Summary Log</h4>
+        <table class="table-simple">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Avg Glucose</th>
+              <th>Time in Range</th>
+              <th>Total Insulin</th>
+              <th>Clinical Note</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Thu, Aug 18 (Today)</td>
+              <td><span style="font-weight:600; color:var(--danger);">78 mg/dL</span></td>
+              <td>71%</td>
+              <td>18 U</td>
+              <td><span class="badge badge-danger">Hypo Event Recorded</span></td>
+            </tr>
+            <tr>
+              <td>Wed, Aug 17</td>
+              <td><span style="font-weight:600;">115 mg/dL</span></td>
+              <td>88%</td>
+              <td>22 U</td>
+              <td><span class="badge badge-success">Target Met</span></td>
+            </tr>
+            <tr>
+              <td>Tue, Aug 16</td>
+              <td><span style="font-weight:600;">108 mg/dL</span></td>
+              <td>92%</td>
+              <td>24 U</td>
+              <td><span class="badge badge-success">Target Met</span></td>
+            </tr>
+            <tr>
+              <td>Mon, Aug 15</td>
+              <td><span style="font-weight:600;">132 mg/dL</span></td>
+              <td>81%</td>
+              <td>26 U</td>
+              <td><span class="badge badge-warning">Mild Hyperglycemia</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script>
+// --- NAVIGATION LOGIC ---
+const pageData = {
+  dashboard: { title: "Patient Dashboard", subtitle: "Overview of your glucose metrics and daily logs." },
+  quicklog: { title: "Clinical Data Entry", subtitle: "Record your blood glucose, insulin doses, and activities." },
+  mealcarbs: { title: "Food & Nutrition Database", subtitle: "Search medical-grade nutritional profiles for meals." },
+  correction: { title: "Emergency Care Protocol", subtitle: "Follow these steps to treat hypoglycemia safely." },
+  trends: { title: "Clinical Reports & Trends", subtitle: "Analyze your historical data and generate reports." }
+};
+
+function navigate(pageId) {
+  // Update Links
+  document.querySelectorAll('.nav-link').forEach(link => {
+    link.classList.remove('active');
+    if (link.getAttribute('data-target') === pageId) {
+      link.classList.add('active');
+    }
+  });
+
+  // Update Sections
+  document.querySelectorAll('.page-section').forEach(section => {
+    section.classList.remove('active');
+  });
+  document.getElementById(pageId).classList.add('active');
+
+  // Update Hero
+  document.getElementById('hero-title').innerText = pageData[pageId].title;
+  document.getElementById('hero-subtitle').innerText = pageData[pageId].subtitle;
+
+  // Redraw chart if trends page
+  if (pageId === 'trends') {
+    setTimeout(renderChart, 50);
+  }
+}
+
+// --- IMAGE UPLOAD MOCK LOGIC ---
+function handleImageUpload(event) {
+  const file = event.target.files[0];
+  if (!file) return;
+  
+  const searchInput = document.querySelector('.search-input');
+  searchInput.value = "Scanning image...";
+  
+  // Simulate AI scanning delay
+  setTimeout(() => {
+    // Generate a random food name for fun mock interaction
+    const mockFoods = ["Samosa", "Paneer Tikka", "Masala Dosa", "Gulab Jamun", "Chicken Biryani"];
+    const detectedFood = mockFoods[Math.floor(Math.random() * mockFoods.length)];
+    
+    searchInput.value = detectedFood;
+    
+    // Trigger the existing mock search logic
+    document.querySelector('.search-btn').click();
+  }, 1500);
+}
+
+// --- MOCK SEARCH LOGIC (For Hackathon Demo) ---
+document.querySelector('.search-btn').addEventListener('click', function() {
+  const query = document.querySelector('.search-input').value || "Unknown Food";
+  
+  // Update Breakdown Title
+  document.querySelector('#mealcarbs .card-title').innerText = `Nutritional Breakdown: ${query}`;
+  
+  // Update the Table with Mock Data based on query
+  let mockCarbs = Math.floor(Math.random() * 40) + 20; // random carbs between 20 and 60
+  let mockBolus = (mockCarbs / 15).toFixed(1);
+  
+  const tbody = document.querySelector('#mealcarbs tbody');
+  tbody.innerHTML = `
+    <tr>
+      <td>${query} (Standard Serving)</td>
+      <td><span class="badge badge-warning">Medium GI</span></td>
+      <td>1 Serving</td>
+      <td style="text-align:right; font-weight:600;">${mockCarbs}g</td>
+    </tr>
+  `;
+  
+  // Update Total Carbs and Bolus
+  const summaryNumbers = document.querySelectorAll('#mealcarbs .grid-row > div:nth-child(2) div');
+  summaryNumbers[1].innerHTML = `${mockCarbs}<span style="font-size:16px; font-weight:400; color:var(--text-main);">g</span>`;
+  summaryNumbers[3].innerText = `${mockBolus} Units`;
+});
+
+// Allow Enter key to trigger search
+document.querySelector('.search-input').addEventListener('keypress', function(e) {
+  if (e.key === 'Enter') {
+    document.querySelector('.search-btn').click();
+  }
+});
+
+// --- NUMPAD LOGIC ---
+let npValue = "78";
+function np(key) {
+  let display = document.getElementById('numpad-display');
+  if (key === 'del') {
+    npValue = npValue.slice(0, -1) || "0";
+  } else {
+    if (npValue === "0") npValue = key;
+    else if (npValue.length < 3) npValue += key;
+  }
+  display.innerText = npValue;
+}
+
+// --- SELECTOR LOGIC ---
+function selectItem(element, group) {
+  // Simple logic to toggle siblings
+  let siblings = element.parentNode.querySelectorAll('.selector-item');
+  siblings.forEach(s => s.classList.remove('selected'));
+  element.classList.add('selected');
+}
+
+// --- FORM SUBMIT LOGIC ---
+function submitLog() {
+  let btn = document.getElementById('log-submit-btn');
+  btn.innerText = "✓ Record Saved to Database";
+  btn.style.backgroundColor = "var(--success)";
+  btn.style.borderColor = "var(--success)";
+  setTimeout(() => {
+    btn.innerText = "Save Clinical Entry";
+    btn.style.backgroundColor = "";
+    btn.style.borderColor = "";
+  }, 2500);
+}
+
+function rescueLog() {
+  let btn = document.getElementById('rescue-btn');
+  btn.innerText = "✓ Protocol Active - Timer Started";
+  btn.style.backgroundColor = "var(--success)";
+  btn.style.borderColor = "var(--success)";
+  
+  // Start countdown logic
+  let timeLeft = 900; // 15 mins
+  let timerDisplay = document.getElementById('protocol-timer');
+  
+  let interval = setInterval(() => {
+    timeLeft--;
+    let m = Math.floor(timeLeft / 60);
+    let s = timeLeft % 60;
+    timerDisplay.innerText = `${m}:${s < 10 ? '0' : ''}${s}`;
+    if (timeLeft <= 0) clearInterval(interval);
+  }, 1000);
+}
+
+// --- CHART RENDERER (Clinical Style) ---
+function renderChart() {
+  const canvas = document.getElementById('clinical-chart');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  
+  // Fix resolution for high DPI displays
+  const dpr = window.devicePixelRatio || 1;
+  const rect = canvas.parentNode.getBoundingClientRect();
+  canvas.width = rect.width * dpr;
+  canvas.height = rect.height * dpr;
+  ctx.scale(dpr, dpr);
+  canvas.style.width = `${rect.width}px`;
+  canvas.style.height = `${rect.height}px`;
+
+  const W = rect.width;
+  const H = rect.height;
+  
+  const data = [132, 108, 115, 78, 120, 95, 110];
+  const labels = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+  
+  const pad = { t: 20, r: 20, b: 30, l: 40 };
+  const cW = W - pad.l - pad.r;
+  const cH = H - pad.t - pad.b;
+  const minVal = 50, maxVal = 200;
+  
+  const getX = (i) => pad.l + (i / (data.length - 1)) * cW;
+  const getY = (val) => pad.t + cH - ((val - minVal) / (maxVal - minVal)) * cH;
+
+  ctx.clearRect(0, 0, W, H);
+
+  // Draw Target Range Background (70-180)
+  ctx.fillStyle = "rgba(40, 167, 69, 0.05)";
+  ctx.fillRect(pad.l, getY(180), cW, getY(70) - getY(180));
+  
+  // Draw Grid & Y-Axis Labels
+  ctx.fillStyle = "#6c757d";
+  ctx.font = "12px Inter, sans-serif";
+  ctx.textAlign = "right";
+  ctx.textBaseline = "middle";
+  
+  [50, 100, 150, 200].forEach(val => {
+    let y = getY(val);
+    ctx.fillText(val, pad.l - 10, y);
+    
+    ctx.beginPath();
+    ctx.moveTo(pad.l, y);
+    ctx.lineTo(W - pad.r, y);
+    ctx.strokeStyle = "#e9ecef";
+    ctx.lineWidth = 1;
+    ctx.stroke();
+  });
+
+  // Target Range lines
+  ctx.beginPath();
+  ctx.moveTo(pad.l, getY(180));
+  ctx.lineTo(W - pad.r, getY(180));
+  ctx.moveTo(pad.l, getY(70));
+  ctx.lineTo(W - pad.r, getY(70));
+  ctx.strokeStyle = "rgba(40, 167, 69, 0.3)";
+  ctx.setLineDash([5, 5]);
+  ctx.stroke();
+  ctx.setLineDash([]);
+
+  // Draw Data Line
+  ctx.beginPath();
+  data.forEach((val, i) => {
+    if (i === 0) ctx.moveTo(getX(i), getY(val));
+    else ctx.lineTo(getX(i), getY(val));
+  });
+  ctx.strokeStyle = "#005096"; // Primary blue
+  ctx.lineWidth = 3;
+  ctx.lineJoin = "round";
+  ctx.stroke();
+
+  // Draw Points & X-Axis Labels
+  ctx.textAlign = "center";
+  ctx.textBaseline = "top";
+  
+  data.forEach((val, i) => {
+    let x = getX(i);
+    let y = getY(val);
+    
+    // Determine color based on clinical range
+    let dotColor = "#28a745"; // Success (In range)
+    if (val < 70) dotColor = "#dc3545"; // Danger (Low)
+    if (val > 180) dotColor = "#ffc107"; // Warning (High)
+    if (val >= 70 && val <= 80) dotColor = "#dc3545"; // Borderline Low in this dataset for Thu (78)
+    
+    // Draw Point
+    ctx.beginPath();
+    ctx.arc(x, y, 6, 0, Math.PI * 2);
+    ctx.fillStyle = "#ffffff";
+    ctx.fill();
+    ctx.strokeStyle = dotColor;
+    ctx.lineWidth = 2.5;
+    ctx.stroke();
+
+    // Draw X Label
+    ctx.fillStyle = "#6c757d";
+    ctx.fillText(labels[i], x, H - pad.b + 10);
+    
+    // Draw Value Tooltip-style for today (Thu)
+    if (labels[i] === "Thu") {
+      ctx.fillStyle = dotColor;
+      ctx.font = "bold 12px Inter";
+      ctx.fillText(val, x, y - 24);
+    }
+  });
+}
+
+// Initialize chart on resize if visible
+window.addEventListener('resize', () => {
+  if (document.getElementById('trends').classList.contains('active')) {
+    renderChart();
+  }
+});
+</script>
+</body>
+</html>
