@@ -1,0 +1,27 @@
+# Core framework
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+
+# Pydantic v2 (FastAPI >=0.100 uses this)
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+python-dotenv>=1.0.0
+
+# Fuzzy meal matching
+rapidfuzz>=3.9.0
+
+# ML layer (P0: stub, P1: logistic regression)
+numpy>=1.26.0
+scikit-learn>=1.5.0
+
+# Firebase Admin SDK + Firestore (P1)
+firebase-admin>=6.5.0
+google-cloud-firestore>=2.16.0
+
+# HTTP client (tests + optional future integrations)
+httpx>=0.27.0
+
+# Testing
+pytest>=8.2.0
+pytest-asyncio>=0.23.0
+anyio[trio]>=4.4.0

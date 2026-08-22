@@ -1,0 +1,1391 @@
+{
+  "version": "1.0",
+  "source": "Curated subset based on ICMR-NIN Food Composition Tables (2017), National Institute of Nutrition, Hyderabad. Serving sizes reflect typical Indian household portions.",
+  "disclaimer": "This is a demonstration dataset for Carb Sync MVP. Values represent estimates for typical servings and may vary based on preparation method, ingredient proportions, and regional variation. Not a substitute for professional dietary advice.",
+  "last_updated": "2026-08-19",
+  "foods": [
+    {
+      "id": "rajma_chawal",
+      "name": "Rajma Chawal",
+      "aliases": [
+        "rajma rice", "kidney bean rice", "rajma dal chawal", "rajama chawal",
+        "rajmah chawal", "kidney beans with rice"
+      ],
+      "serving_description": "1 standard plate — cooked rice, rajma curry, kachumber salad, curd",
+      "serving_size_g": 400,
+      "components": [
+        {"name": "Cooked rice", "carbs_g": 42.0},
+        {"name": "Rajma curry (kidney beans)", "carbs_g": 18.0},
+        {"name": "Kachumber salad", "carbs_g": 2.0},
+        {"name": "Curd (dahi)", "carbs_g": 4.0}
+      ],
+      "total_carbs_g": 66.0,
+      "range_low_g": 60.0,
+      "range_high_g": 72.0,
+      "protein_g": 18.0,
+      "fat_g": 8.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.91,
+      "source_note": "ICMR-NIN 2017: Rice (cooked) ref. Table 1 pg. 28; Rajma ref. Table 3 pg. 45. Mixed-meal GI estimated MEDIUM due to protein and fat content."
+    },
+    {
+      "id": "dal_chawal",
+      "name": "Dal Chawal",
+      "aliases": [
+        "daal chawal", "dal rice", "lentil rice", "dhal chawal",
+        "arhar dal chawal", "toor dal chawal", "dal bhat"
+      ],
+      "serving_description": "1 standard plate — cooked rice with yellow lentil curry",
+      "serving_size_g": 350,
+      "components": [
+        {"name": "Cooked rice", "carbs_g": 45.0},
+        {"name": "Dal (yellow lentil curry)", "carbs_g": 17.0},
+        {"name": "Pickle/accompaniment", "carbs_g": 3.0}
+      ],
+      "total_carbs_g": 65.0,
+      "range_low_g": 58.0,
+      "range_high_g": 72.0,
+      "protein_g": 16.0,
+      "fat_g": 6.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.90,
+      "source_note": "ICMR-NIN 2017: Arhar/Toor dal ref. Table 3 pg. 42; Rice ref. pg. 28."
+    },
+    {
+      "id": "sambar_rice",
+      "name": "Sambar Rice",
+      "aliases": [
+        "sambar sadham", "sambar sadam", "rice with sambar"
+      ],
+      "serving_description": "1 plate — cooked rice with sambar, typically served with papad",
+      "serving_size_g": 300,
+      "components": [
+        {"name": "Cooked rice", "carbs_g": 42.0},
+        {"name": "Sambar", "carbs_g": 14.0}
+      ],
+      "total_carbs_g": 56.0,
+      "range_low_g": 50.0,
+      "range_high_g": 62.0,
+      "protein_g": 10.0,
+      "fat_g": 5.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.88,
+      "source_note": "ICMR-NIN 2017: Sambar ref. Table 9 pg. 88."
+    },
+    {
+      "id": "curd_rice",
+      "name": "Curd Rice",
+      "aliases": [
+        "thayir sadam", "dahi chawal", "curd rice bowl", "dahi bhat"
+      ],
+      "serving_description": "1 bowl — cooked rice with curd and tempering",
+      "serving_size_g": 300,
+      "components": [
+        {"name": "Cooked rice", "carbs_g": 40.0},
+        {"name": "Curd", "carbs_g": 4.0},
+        {"name": "Tempering (tadka)", "carbs_g": 1.0}
+      ],
+      "total_carbs_g": 45.0,
+      "range_low_g": 40.0,
+      "range_high_g": 50.0,
+      "protein_g": 8.0,
+      "fat_g": 4.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.88,
+      "source_note": "ICMR-NIN 2017: Curd ref. Table 7 pg. 68; Rice pg. 28."
+    },
+    {
+      "id": "lemon_rice",
+      "name": "Lemon Rice",
+      "aliases": [
+        "chitranna", "elumichai sadam", "nimbu chawal"
+      ],
+      "serving_description": "1 plate — tempered rice with lemon juice",
+      "serving_size_g": 200,
+      "components": [
+        {"name": "Tempered rice with lemon", "carbs_g": 50.0}
+      ],
+      "total_carbs_g": 50.0,
+      "range_low_g": 44.0,
+      "range_high_g": 56.0,
+      "protein_g": 5.0,
+      "fat_g": 8.0,
+      "estimated_gi": "HIGH",
+      "confidence": 0.85,
+      "source_note": "ICMR-NIN 2017: Rice pg. 28. GI estimated HIGH for plain rice base."
+    },
+    {
+      "id": "chicken_biryani",
+      "name": "Chicken Biryani",
+      "aliases": [
+        "biryani chicken", "hyderabadi biryani", "dum biryani", "kacchi biryani"
+      ],
+      "serving_description": "1 standard serving — basmati rice with chicken and spices",
+      "serving_size_g": 400,
+      "components": [
+        {"name": "Basmati rice (cooked)", "carbs_g": 50.0},
+        {"name": "Mixed vegetables and spices", "carbs_g": 7.0}
+      ],
+      "total_carbs_g": 57.0,
+      "range_low_g": 50.0,
+      "range_high_g": 65.0,
+      "protein_g": 28.0,
+      "fat_g": 14.0,
+      "estimated_gi": "HIGH",
+      "confidence": 0.80,
+      "source_note": "ICMR-NIN 2017: Basmati rice ref. pg. 30. Portion estimate for restaurant serving. GI HIGH for white rice base."
+    },
+    {
+      "id": "veg_biryani",
+      "name": "Vegetable Biryani",
+      "aliases": [
+        "veg biryani", "veg dum biryani", "mixed veg biryani"
+      ],
+      "serving_description": "1 serving — basmati rice with mixed vegetables",
+      "serving_size_g": 350,
+      "components": [
+        {"name": "Basmati rice (cooked)", "carbs_g": 50.0},
+        {"name": "Mixed vegetables", "carbs_g": 10.0}
+      ],
+      "total_carbs_g": 60.0,
+      "range_low_g": 53.0,
+      "range_high_g": 67.0,
+      "protein_g": 8.0,
+      "fat_g": 10.0,
+      "estimated_gi": "HIGH",
+      "confidence": 0.82,
+      "source_note": "ICMR-NIN 2017: Basmati rice pg. 30; Mixed vegetables ref. pg. 56."
+    },
+    {
+      "id": "khichdi",
+      "name": "Khichdi",
+      "aliases": [
+        "khichri", "khichri", "dal khichdi", "moong dal khichdi"
+      ],
+      "serving_description": "1 bowl — rice and moong dal cooked together",
+      "serving_size_g": 250,
+      "components": [
+        {"name": "Cooked rice", "carbs_g": 20.0},
+        {"name": "Moong dal", "carbs_g": 15.0},
+        {"name": "Vegetables", "carbs_g": 3.0}
+      ],
+      "total_carbs_g": 38.0,
+      "range_low_g": 33.0,
+      "range_high_g": 43.0,
+      "protein_g": 10.0,
+      "fat_g": 4.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.89,
+      "source_note": "ICMR-NIN 2017: Moong dal ref. Table 3 pg. 43; Rice pg. 28."
+    },
+    {
+      "id": "pongal",
+      "name": "Pongal",
+      "aliases": [
+        "ven pongal", "ghee pongal", "pongal rice"
+      ],
+      "serving_description": "1 bowl — rice and moong dal cooked with ghee and pepper",
+      "serving_size_g": 250,
+      "components": [
+        {"name": "Cooked rice", "carbs_g": 28.0},
+        {"name": "Moong dal", "carbs_g": 14.0},
+        {"name": "Ghee (negligible carbs)", "carbs_g": 0.0}
+      ],
+      "total_carbs_g": 42.0,
+      "range_low_g": 36.0,
+      "range_high_g": 48.0,
+      "protein_g": 9.0,
+      "fat_g": 8.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.87,
+      "source_note": "ICMR-NIN 2017: Rice and moong dal combination."
+    },
+    {
+      "id": "veg_pulao",
+      "name": "Vegetable Pulao",
+      "aliases": [
+        "veg pulao", "vegetable pilaf", "veg pilaf", "pulao"
+      ],
+      "serving_description": "1 plate — basmati rice cooked with mixed vegetables and spices",
+      "serving_size_g": 250,
+      "components": [
+        {"name": "Basmati rice (cooked)", "carbs_g": 44.0},
+        {"name": "Mixed vegetables", "carbs_g": 6.0}
+      ],
+      "total_carbs_g": 50.0,
+      "range_low_g": 44.0,
+      "range_high_g": 56.0,
+      "protein_g": 6.0,
+      "fat_g": 8.0,
+      "estimated_gi": "HIGH",
+      "confidence": 0.85,
+      "source_note": "ICMR-NIN 2017: Basmati rice pg. 30."
+    },
+    {
+      "id": "roti_2",
+      "name": "Roti (2 pieces)",
+      "aliases": [
+        "chapati 2", "chapatti 2", "2 rotis", "two rotis", "2 chapati",
+        "phulka 2", "roti", "chapati"
+      ],
+      "serving_description": "2 standard whole wheat flatbreads (~30g each)",
+      "serving_size_g": 60,
+      "components": [
+        {"name": "Whole wheat roti", "carbs_g": 15.0},
+        {"name": "Whole wheat roti", "carbs_g": 15.0}
+      ],
+      "total_carbs_g": 30.0,
+      "range_low_g": 26.0,
+      "range_high_g": 34.0,
+      "protein_g": 5.0,
+      "fat_g": 2.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.93,
+      "source_note": "ICMR-NIN 2017: Wheat flour (whole wheat) ref. Table 1 pg. 24. GI MEDIUM (62) per published data."
+    },
+    {
+      "id": "roti_1",
+      "name": "Roti (1 piece)",
+      "aliases": [
+        "chapati 1", "one roti", "1 roti", "1 chapati", "phulka", "single roti"
+      ],
+      "serving_description": "1 standard whole wheat flatbread (~30g)",
+      "serving_size_g": 30,
+      "components": [
+        {"name": "Whole wheat roti", "carbs_g": 15.0}
+      ],
+      "total_carbs_g": 15.0,
+      "range_low_g": 13.0,
+      "range_high_g": 17.0,
+      "protein_g": 2.5,
+      "fat_g": 1.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.93,
+      "source_note": "ICMR-NIN 2017: Whole wheat flour ref. pg. 24."
+    },
+    {
+      "id": "plain_paratha",
+      "name": "Plain Paratha",
+      "aliases": [
+        "paratha", "tawa paratha", "ghee paratha"
+      ],
+      "serving_description": "1 standard layered whole wheat flatbread with oil/ghee",
+      "serving_size_g": 80,
+      "components": [
+        {"name": "Whole wheat paratha", "carbs_g": 32.0}
+      ],
+      "total_carbs_g": 32.0,
+      "range_low_g": 28.0,
+      "range_high_g": 36.0,
+      "protein_g": 5.0,
+      "fat_g": 6.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.91,
+      "source_note": "ICMR-NIN 2017: Paratha (plain) ref. Table 9 pg. 86."
+    },
+    {
+      "id": "aloo_paratha",
+      "name": "Aloo Paratha",
+      "aliases": [
+        "potato paratha", "stuffed paratha", "aloo ka paratha"
+      ],
+      "serving_description": "1 paratha stuffed with spiced mashed potato",
+      "serving_size_g": 120,
+      "components": [
+        {"name": "Whole wheat paratha", "carbs_g": 32.0},
+        {"name": "Potato filling (spiced)", "carbs_g": 12.0}
+      ],
+      "total_carbs_g": 44.0,
+      "range_low_g": 38.0,
+      "range_high_g": 50.0,
+      "protein_g": 6.0,
+      "fat_g": 8.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.87,
+      "source_note": "ICMR-NIN 2017: Paratha pg. 86; Potato ref. Table 4 pg. 50."
+    },
+    {
+      "id": "methi_paratha",
+      "name": "Methi Paratha",
+      "aliases": [
+        "fenugreek paratha", "methi ka paratha"
+      ],
+      "serving_description": "1 paratha made with fenugreek leaves",
+      "serving_size_g": 80,
+      "components": [
+        {"name": "Whole wheat paratha with methi", "carbs_g": 28.0}
+      ],
+      "total_carbs_g": 28.0,
+      "range_low_g": 24.0,
+      "range_high_g": 32.0,
+      "protein_g": 5.5,
+      "fat_g": 5.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.86,
+      "source_note": "ICMR-NIN 2017: Whole wheat paratha with fenugreek; methi reduces GI slightly."
+    },
+    {
+      "id": "puri_2",
+      "name": "Puri (2 pieces)",
+      "aliases": [
+        "poori 2", "2 puris", "two puris", "puri"
+      ],
+      "serving_description": "2 deep-fried whole wheat puffed bread",
+      "serving_size_g": 60,
+      "components": [
+        {"name": "Whole wheat puri", "carbs_g": 14.0},
+        {"name": "Whole wheat puri", "carbs_g": 14.0}
+      ],
+      "total_carbs_g": 28.0,
+      "range_low_g": 24.0,
+      "range_high_g": 32.0,
+      "protein_g": 4.0,
+      "fat_g": 8.0,
+      "estimated_gi": "HIGH",
+      "confidence": 0.89,
+      "source_note": "ICMR-NIN 2017: Puri ref. Table 9 pg. 87. GI HIGH due to deep frying causing faster digestion."
+    },
+    {
+      "id": "bhatura",
+      "name": "Bhatura",
+      "aliases": [
+        "batura", "1 bhatura", "bhatura (chole)"
+      ],
+      "serving_description": "1 large deep-fried leavened bread (served with chole)",
+      "serving_size_g": 90,
+      "components": [
+        {"name": "Maida bhatura", "carbs_g": 40.0}
+      ],
+      "total_carbs_g": 40.0,
+      "range_low_g": 35.0,
+      "range_high_g": 45.0,
+      "protein_g": 5.0,
+      "fat_g": 10.0,
+      "estimated_gi": "HIGH",
+      "confidence": 0.87,
+      "source_note": "ICMR-NIN 2017: Refined flour (maida) ref. pg. 25. GI HIGH for refined flour."
+    },
+    {
+      "id": "chole_bhature",
+      "name": "Chole Bhature",
+      "aliases": [
+        "chhole bhature", "chole bature", "chana bhatura"
+      ],
+      "serving_description": "1 bhatura + 1 cup chole (chickpea curry)",
+      "serving_size_g": 280,
+      "components": [
+        {"name": "Bhatura (deep-fried bread)", "carbs_g": 40.0},
+        {"name": "Chole (chickpea curry)", "carbs_g": 28.0}
+      ],
+      "total_carbs_g": 68.0,
+      "range_low_g": 60.0,
+      "range_high_g": 76.0,
+      "protein_g": 18.0,
+      "fat_g": 18.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.85,
+      "source_note": "ICMR-NIN 2017: Bhatura pg. 87; Chickpeas ref. Table 3 pg. 40. Mixed-meal GI MEDIUM due to chickpea protein and fiber."
+    },
+    {
+      "id": "naan",
+      "name": "Naan",
+      "aliases": [
+        "1 naan", "tandoori naan", "garlic naan", "plain naan"
+      ],
+      "serving_description": "1 standard tandoor-baked leavened bread",
+      "serving_size_g": 80,
+      "components": [
+        {"name": "Maida naan", "carbs_g": 40.0}
+      ],
+      "total_carbs_g": 40.0,
+      "range_low_g": 35.0,
+      "range_high_g": 45.0,
+      "protein_g": 6.0,
+      "fat_g": 4.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.86,
+      "source_note": "ICMR-NIN 2017: Naan ref. Table 9 pg. 87."
+    },
+    {
+      "id": "thepla_2",
+      "name": "Thepla (2 pieces)",
+      "aliases": [
+        "methi thepla", "thepla", "gujarati thepla", "2 thepla"
+      ],
+      "serving_description": "2 Gujarati flatbreads made with whole wheat and fenugreek",
+      "serving_size_g": 80,
+      "components": [
+        {"name": "Whole wheat methi thepla", "carbs_g": 15.0},
+        {"name": "Whole wheat methi thepla", "carbs_g": 15.0}
+      ],
+      "total_carbs_g": 30.0,
+      "range_low_g": 26.0,
+      "range_high_g": 34.0,
+      "protein_g": 5.0,
+      "fat_g": 6.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.84,
+      "source_note": "ICMR-NIN 2017: Whole wheat flatbread variant."
+    },
+    {
+      "id": "idli_2",
+      "name": "Idli (2 pieces)",
+      "aliases": [
+        "idly", "idli idly", "2 idlis", "two idlis", "idli", "plain idli"
+      ],
+      "serving_description": "2 steamed rice and lentil cakes",
+      "serving_size_g": 100,
+      "components": [
+        {"name": "Steamed idli", "carbs_g": 15.0},
+        {"name": "Steamed idli", "carbs_g": 15.0}
+      ],
+      "total_carbs_g": 30.0,
+      "range_low_g": 26.0,
+      "range_high_g": 34.0,
+      "protein_g": 4.0,
+      "fat_g": 0.5,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.92,
+      "source_note": "ICMR-NIN 2017: Idli ref. Table 9 pg. 84. GI MEDIUM (~70) per published studies."
+    },
+    {
+      "id": "masala_dosa",
+      "name": "Masala Dosa",
+      "aliases": [
+        "masala dose", "potato dosa", "masala dosai", "crispy masala dosa"
+      ],
+      "serving_description": "1 rice and lentil crepe filled with spiced potato filling",
+      "serving_size_g": 200,
+      "components": [
+        {"name": "Rice-lentil dosa (crepe)", "carbs_g": 40.0},
+        {"name": "Potato masala filling", "carbs_g": 14.0}
+      ],
+      "total_carbs_g": 54.0,
+      "range_low_g": 48.0,
+      "range_high_g": 60.0,
+      "protein_g": 8.0,
+      "fat_g": 8.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.87,
+      "source_note": "ICMR-NIN 2017: Dosa ref. Table 9 pg. 84; Potato pg. 50."
+    },
+    {
+      "id": "plain_dosa",
+      "name": "Plain Dosa",
+      "aliases": [
+        "dosa", "dose", "dosai", "sada dosa", "plain dose"
+      ],
+      "serving_description": "1 standard thin rice and lentil crepe",
+      "serving_size_g": 150,
+      "components": [
+        {"name": "Rice-lentil dosa", "carbs_g": 42.0}
+      ],
+      "total_carbs_g": 42.0,
+      "range_low_g": 36.0,
+      "range_high_g": 48.0,
+      "protein_g": 5.0,
+      "fat_g": 4.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.90,
+      "source_note": "ICMR-NIN 2017: Dosa ref. Table 9 pg. 84."
+    },
+    {
+      "id": "uttapam",
+      "name": "Uttapam",
+      "aliases": [
+        "uthappam", "utthapam", "onion uttapam", "tomato uttapam"
+      ],
+      "serving_description": "1 thick rice and lentil pancake with vegetable toppings",
+      "serving_size_g": 150,
+      "components": [
+        {"name": "Uttapam with vegetables", "carbs_g": 36.0}
+      ],
+      "total_carbs_g": 36.0,
+      "range_low_g": 30.0,
+      "range_high_g": 42.0,
+      "protein_g": 6.0,
+      "fat_g": 5.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.87,
+      "source_note": "ICMR-NIN 2017: Thick dosa variant with vegetable additions."
+    },
+    {
+      "id": "medu_vada_2",
+      "name": "Medu Vada (2 pieces)",
+      "aliases": [
+        "vada", "ulundu vada", "dal vada 2", "2 vadas", "medhu vadai"
+      ],
+      "serving_description": "2 deep-fried urad dal doughnuts",
+      "serving_size_g": 100,
+      "components": [
+        {"name": "Urad dal vada", "carbs_g": 11.0},
+        {"name": "Urad dal vada", "carbs_g": 11.0}
+      ],
+      "total_carbs_g": 22.0,
+      "range_low_g": 18.0,
+      "range_high_g": 26.0,
+      "protein_g": 6.0,
+      "fat_g": 8.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.86,
+      "source_note": "ICMR-NIN 2017: Urad dal ref. Table 3 pg. 44."
+    },
+    {
+      "id": "rava_idli_2",
+      "name": "Rava Idli (2 pieces)",
+      "aliases": [
+        "semolina idli", "rava idly", "suji idli"
+      ],
+      "serving_description": "2 steamed semolina idlis",
+      "serving_size_g": 100,
+      "components": [
+        {"name": "Semolina idli", "carbs_g": 15.0},
+        {"name": "Semolina idli", "carbs_g": 15.0}
+      ],
+      "total_carbs_g": 30.0,
+      "range_low_g": 26.0,
+      "range_high_g": 34.0,
+      "protein_g": 5.0,
+      "fat_g": 3.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.84,
+      "source_note": "ICMR-NIN 2017: Semolina (rava/suji) ref. pg. 26."
+    },
+    {
+      "id": "appam_2",
+      "name": "Appam (2 pieces)",
+      "aliases": [
+        "hoppers", "appam", "rice appam", "palappam"
+      ],
+      "serving_description": "2 fermented rice flour bowl-shaped pancakes",
+      "serving_size_g": 120,
+      "components": [
+        {"name": "Fermented rice appam", "carbs_g": 18.0},
+        {"name": "Fermented rice appam", "carbs_g": 18.0}
+      ],
+      "total_carbs_g": 36.0,
+      "range_low_g": 30.0,
+      "range_high_g": 42.0,
+      "protein_g": 3.0,
+      "fat_g": 2.0,
+      "estimated_gi": "HIGH",
+      "confidence": 0.82,
+      "source_note": "ICMR-NIN 2017: Rice flour ref. pg. 27. GI HIGH for fermented rice preparation."
+    },
+    {
+      "id": "poha",
+      "name": "Poha",
+      "aliases": [
+        "aval", "flattened rice", "rice flakes", "kanda poha", "plain poha"
+      ],
+      "serving_description": "1 bowl — flattened rice tempered with onion, mustard, and peanuts",
+      "serving_size_g": 200,
+      "components": [
+        {"name": "Flattened rice (poha)", "carbs_g": 40.0},
+        {"name": "Peanuts", "carbs_g": 4.0},
+        {"name": "Onion and spices", "carbs_g": 4.0}
+      ],
+      "total_carbs_g": 48.0,
+      "range_low_g": 42.0,
+      "range_high_g": 54.0,
+      "protein_g": 6.0,
+      "fat_g": 6.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.88,
+      "source_note": "ICMR-NIN 2017: Poha ref. Table 1 pg. 29."
+    },
+    {
+      "id": "aloo_poha",
+      "name": "Aloo Poha",
+      "aliases": [
+        "potato poha", "batata poha", "aloo wala poha"
+      ],
+      "serving_description": "1 bowl — flattened rice with potato, onion and spices",
+      "serving_size_g": 220,
+      "components": [
+        {"name": "Flattened rice (poha)", "carbs_g": 40.0},
+        {"name": "Potato (boiled)", "carbs_g": 8.0},
+        {"name": "Peanuts and spices", "carbs_g": 2.0}
+      ],
+      "total_carbs_g": 50.0,
+      "range_low_g": 44.0,
+      "range_high_g": 56.0,
+      "protein_g": 6.0,
+      "fat_g": 6.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.86,
+      "source_note": "ICMR-NIN 2017: Poha pg. 29; Potato pg. 50."
+    },
+    {
+      "id": "upma",
+      "name": "Upma",
+      "aliases": [
+        "rava upma", "suji upma", "semolina upma"
+      ],
+      "serving_description": "1 bowl — semolina cooked with vegetables and spices",
+      "serving_size_g": 200,
+      "components": [
+        {"name": "Semolina (rava)", "carbs_g": 28.0},
+        {"name": "Mixed vegetables", "carbs_g": 4.0},
+        {"name": "Tempering and cashews", "carbs_g": 2.0}
+      ],
+      "total_carbs_g": 34.0,
+      "range_low_g": 28.0,
+      "range_high_g": 40.0,
+      "protein_g": 6.0,
+      "fat_g": 6.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.88,
+      "source_note": "ICMR-NIN 2017: Semolina (suji/rava) ref. pg. 26."
+    },
+    {
+      "id": "sabudana_khichdi",
+      "name": "Sabudana Khichdi",
+      "aliases": [
+        "sago khichdi", "sabudana", "tapioca khichdi"
+      ],
+      "serving_description": "1 bowl — tapioca pearls cooked with peanuts and potato",
+      "serving_size_g": 200,
+      "components": [
+        {"name": "Tapioca pearls (sabudana)", "carbs_g": 48.0},
+        {"name": "Peanuts", "carbs_g": 4.0},
+        {"name": "Potato", "carbs_g": 4.0}
+      ],
+      "total_carbs_g": 56.0,
+      "range_low_g": 50.0,
+      "range_high_g": 62.0,
+      "protein_g": 5.0,
+      "fat_g": 8.0,
+      "estimated_gi": "HIGH",
+      "confidence": 0.84,
+      "source_note": "ICMR-NIN 2017: Sago/Sabudana ref. Table 1 pg. 31. GI HIGH for processed tapioca."
+    },
+    {
+      "id": "besan_chilla_2",
+      "name": "Besan Chilla (2 pieces)",
+      "aliases": [
+        "gram flour pancake", "besan cheela", "chilla", "2 chillas"
+      ],
+      "serving_description": "2 pan-cooked savory gram flour pancakes",
+      "serving_size_g": 120,
+      "components": [
+        {"name": "Gram flour (besan) pancake", "carbs_g": 11.0},
+        {"name": "Gram flour (besan) pancake", "carbs_g": 11.0}
+      ],
+      "total_carbs_g": 22.0,
+      "range_low_g": 18.0,
+      "range_high_g": 26.0,
+      "protein_g": 8.0,
+      "fat_g": 4.0,
+      "estimated_gi": "LOW",
+      "confidence": 0.86,
+      "source_note": "ICMR-NIN 2017: Besan/Gram flour ref. Table 3 pg. 41. GI LOW for chickpea flour."
+    },
+    {
+      "id": "dhokla",
+      "name": "Dhokla",
+      "aliases": [
+        "khaman dhokla", "steamed dhokla", "gujarati dhokla"
+      ],
+      "serving_description": "100g — steamed gram flour cake (Gujarati snack)",
+      "serving_size_g": 100,
+      "components": [
+        {"name": "Steamed besan dhokla", "carbs_g": 22.0}
+      ],
+      "total_carbs_g": 22.0,
+      "range_low_g": 18.0,
+      "range_high_g": 26.0,
+      "protein_g": 6.0,
+      "fat_g": 2.0,
+      "estimated_gi": "LOW",
+      "confidence": 0.86,
+      "source_note": "ICMR-NIN 2017: Besan ref. pg. 41. Fermentation may further lower GI."
+    },
+    {
+      "id": "dal_tadka",
+      "name": "Dal Tadka",
+      "aliases": [
+        "tarka dal", "tempered dal", "yellow dal", "dal fry", "arhar dal"
+      ],
+      "serving_description": "1 cup — yellow lentils with a spiced butter/oil tempering",
+      "serving_size_g": 200,
+      "components": [
+        {"name": "Cooked yellow lentils", "carbs_g": 22.0}
+      ],
+      "total_carbs_g": 22.0,
+      "range_low_g": 18.0,
+      "range_high_g": 26.0,
+      "protein_g": 10.0,
+      "fat_g": 6.0,
+      "estimated_gi": "LOW",
+      "confidence": 0.90,
+      "source_note": "ICMR-NIN 2017: Toor/Arhar dal ref. Table 3 pg. 42. GI LOW (~32) per published data."
+    },
+    {
+      "id": "dal_makhani",
+      "name": "Dal Makhani",
+      "aliases": [
+        "makhani dal", "black dal", "urad dal makhani", "kali dal"
+      ],
+      "serving_description": "1 cup — slow-cooked black lentils with butter and cream",
+      "serving_size_g": 200,
+      "components": [
+        {"name": "Black urad lentils", "carbs_g": 20.0},
+        {"name": "Kidney beans (rajma)", "carbs_g": 4.0}
+      ],
+      "total_carbs_g": 24.0,
+      "range_low_g": 20.0,
+      "range_high_g": 28.0,
+      "protein_g": 10.0,
+      "fat_g": 10.0,
+      "estimated_gi": "LOW",
+      "confidence": 0.88,
+      "source_note": "ICMR-NIN 2017: Black urad dal ref. Table 3 pg. 44."
+    },
+    {
+      "id": "chole",
+      "name": "Chole",
+      "aliases": [
+        "chana masala", "chickpea curry", "chhole", "punjabi chole", "chickpeas"
+      ],
+      "serving_description": "1 cup — spiced chickpea curry",
+      "serving_size_g": 200,
+      "components": [
+        {"name": "Chickpeas (cooked)", "carbs_g": 30.0},
+        {"name": "Tomato gravy", "carbs_g": 2.0}
+      ],
+      "total_carbs_g": 32.0,
+      "range_low_g": 28.0,
+      "range_high_g": 36.0,
+      "protein_g": 12.0,
+      "fat_g": 6.0,
+      "estimated_gi": "LOW",
+      "confidence": 0.89,
+      "source_note": "ICMR-NIN 2017: Chickpea (chana) ref. Table 3 pg. 40. GI LOW (~28-36) — high fiber and protein."
+    },
+    {
+      "id": "rajma_curry",
+      "name": "Rajma Curry",
+      "aliases": [
+        "kidney bean curry", "rajma dal", "rajma sabzi"
+      ],
+      "serving_description": "1 cup — spiced kidney bean curry",
+      "serving_size_g": 200,
+      "components": [
+        {"name": "Kidney beans (cooked)", "carbs_g": 22.0},
+        {"name": "Tomato-onion gravy", "carbs_g": 2.0}
+      ],
+      "total_carbs_g": 24.0,
+      "range_low_g": 20.0,
+      "range_high_g": 28.0,
+      "protein_g": 10.0,
+      "fat_g": 4.0,
+      "estimated_gi": "LOW",
+      "confidence": 0.89,
+      "source_note": "ICMR-NIN 2017: Rajma ref. Table 3 pg. 45. GI LOW (~29)."
+    },
+    {
+      "id": "sambar",
+      "name": "Sambar",
+      "aliases": [
+        "sambar curry", "lentil sambar", "south indian sambar"
+      ],
+      "serving_description": "1 cup — South Indian tamarind and lentil vegetable soup",
+      "serving_size_g": 200,
+      "components": [
+        {"name": "Toor dal", "carbs_g": 8.0},
+        {"name": "Mixed vegetables", "carbs_g": 6.0}
+      ],
+      "total_carbs_g": 14.0,
+      "range_low_g": 10.0,
+      "range_high_g": 18.0,
+      "protein_g": 5.0,
+      "fat_g": 3.0,
+      "estimated_gi": "LOW",
+      "confidence": 0.87,
+      "source_note": "ICMR-NIN 2017: Sambar ref. Table 9 pg. 88."
+    },
+    {
+      "id": "kadhi",
+      "name": "Kadhi",
+      "aliases": [
+        "kadhi pakora", "besan kadhi", "punjabi kadhi", "rajasthani kadhi"
+      ],
+      "serving_description": "1 cup — yogurt and gram flour gravy with pakoras",
+      "serving_size_g": 200,
+      "components": [
+        {"name": "Besan-curd kadhi", "carbs_g": 12.0},
+        {"name": "Pakoras", "carbs_g": 4.0}
+      ],
+      "total_carbs_g": 16.0,
+      "range_low_g": 12.0,
+      "range_high_g": 20.0,
+      "protein_g": 6.0,
+      "fat_g": 8.0,
+      "estimated_gi": "LOW",
+      "confidence": 0.84,
+      "source_note": "ICMR-NIN 2017: Besan pg. 41; Curd pg. 68."
+    },
+    {
+      "id": "palak_dal",
+      "name": "Palak Dal",
+      "aliases": [
+        "spinach dal", "dal palak", "lentil spinach"
+      ],
+      "serving_description": "1 cup — lentils cooked with spinach",
+      "serving_size_g": 200,
+      "components": [
+        {"name": "Lentils (mixed)", "carbs_g": 16.0},
+        {"name": "Spinach", "carbs_g": 2.0}
+      ],
+      "total_carbs_g": 18.0,
+      "range_low_g": 14.0,
+      "range_high_g": 22.0,
+      "protein_g": 9.0,
+      "fat_g": 4.0,
+      "estimated_gi": "LOW",
+      "confidence": 0.85,
+      "source_note": "ICMR-NIN 2017: Lentil (masoor) ref. pg. 43; Spinach pg. 57."
+    },
+    {
+      "id": "aloo_sabzi",
+      "name": "Aloo Sabzi",
+      "aliases": [
+        "potato curry", "aloo ki sabzi", "potato vegetable", "potato sabji"
+      ],
+      "serving_description": "1 cup — spiced potato curry",
+      "serving_size_g": 200,
+      "components": [
+        {"name": "Potato (cooked)", "carbs_g": 22.0},
+        {"name": "Tomato-spice base", "carbs_g": 2.0}
+      ],
+      "total_carbs_g": 24.0,
+      "range_low_g": 20.0,
+      "range_high_g": 28.0,
+      "protein_g": 3.0,
+      "fat_g": 4.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.87,
+      "source_note": "ICMR-NIN 2017: Potato ref. Table 4 pg. 50. GI MEDIUM for cooked potato in curry."
+    },
+    {
+      "id": "aloo_gobi",
+      "name": "Aloo Gobi",
+      "aliases": [
+        "potato cauliflower", "aloo gobi sabzi", "cauliflower potato"
+      ],
+      "serving_description": "1 cup — potato and cauliflower curry",
+      "serving_size_g": 200,
+      "components": [
+        {"name": "Potato", "carbs_g": 14.0},
+        {"name": "Cauliflower", "carbs_g": 4.0},
+        {"name": "Spices and tomato", "carbs_g": 2.0}
+      ],
+      "total_carbs_g": 20.0,
+      "range_low_g": 16.0,
+      "range_high_g": 24.0,
+      "protein_g": 4.0,
+      "fat_g": 5.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.86,
+      "source_note": "ICMR-NIN 2017: Potato pg. 50; Cauliflower ref. Table 4 pg. 53."
+    },
+    {
+      "id": "matar_paneer",
+      "name": "Matar Paneer",
+      "aliases": [
+        "peas paneer", "paneer matar", "mutter paneer"
+      ],
+      "serving_description": "1 cup — green peas and cottage cheese curry",
+      "serving_size_g": 200,
+      "components": [
+        {"name": "Green peas", "carbs_g": 12.0},
+        {"name": "Tomato-onion gravy", "carbs_g": 3.0},
+        {"name": "Paneer (cottage cheese, negligible carbs)", "carbs_g": 0.0}
+      ],
+      "total_carbs_g": 15.0,
+      "range_low_g": 12.0,
+      "range_high_g": 18.0,
+      "protein_g": 12.0,
+      "fat_g": 12.0,
+      "estimated_gi": "LOW",
+      "confidence": 0.85,
+      "source_note": "ICMR-NIN 2017: Green peas ref. Table 4 pg. 54; Paneer ref. pg. 68."
+    },
+    {
+      "id": "palak_paneer",
+      "name": "Palak Paneer",
+      "aliases": [
+        "spinach paneer", "paneer palak", "saag paneer"
+      ],
+      "serving_description": "1 cup — spinach puree with cottage cheese",
+      "serving_size_g": 200,
+      "components": [
+        {"name": "Spinach puree", "carbs_g": 8.0},
+        {"name": "Paneer (cottage cheese)", "carbs_g": 0.0},
+        {"name": "Spices and cream", "carbs_g": 2.0}
+      ],
+      "total_carbs_g": 10.0,
+      "range_low_g": 7.0,
+      "range_high_g": 13.0,
+      "protein_g": 12.0,
+      "fat_g": 14.0,
+      "estimated_gi": "LOW",
+      "confidence": 0.86,
+      "source_note": "ICMR-NIN 2017: Spinach pg. 57; Paneer pg. 68."
+    },
+    {
+      "id": "bhindi_masala",
+      "name": "Bhindi Masala",
+      "aliases": [
+        "okra curry", "ladies finger curry", "bhindi sabzi"
+      ],
+      "serving_description": "1 cup — stir-fried okra with spices",
+      "serving_size_g": 150,
+      "components": [
+        {"name": "Okra (bhindi)", "carbs_g": 8.0}
+      ],
+      "total_carbs_g": 8.0,
+      "range_low_g": 6.0,
+      "range_high_g": 10.0,
+      "protein_g": 2.0,
+      "fat_g": 5.0,
+      "estimated_gi": "LOW",
+      "confidence": 0.85,
+      "source_note": "ICMR-NIN 2017: Okra (bhindi) ref. Table 4 pg. 55."
+    },
+    {
+      "id": "samosa",
+      "name": "Samosa",
+      "aliases": [
+        "samosa 1", "1 samosa", "potato samosa", "veg samosa"
+      ],
+      "serving_description": "1 medium deep-fried pastry filled with spiced potato",
+      "serving_size_g": 100,
+      "components": [
+        {"name": "Maida pastry shell", "carbs_g": 16.0},
+        {"name": "Potato filling", "carbs_g": 8.0}
+      ],
+      "total_carbs_g": 24.0,
+      "range_low_g": 20.0,
+      "range_high_g": 28.0,
+      "protein_g": 4.0,
+      "fat_g": 10.0,
+      "estimated_gi": "HIGH",
+      "confidence": 0.83,
+      "source_note": "ICMR-NIN 2017: Samosa ref. Table 9 pg. 89. GI HIGH for fried refined flour."
+    },
+    {
+      "id": "vada_pav",
+      "name": "Vada Pav",
+      "aliases": [
+        "batata vada pav", "mumbai vada pav", "vada pao"
+      ],
+      "serving_description": "1 serving — spiced potato fritter in a bread roll with chutneys",
+      "serving_size_g": 150,
+      "components": [
+        {"name": "Pav (bread roll)", "carbs_g": 24.0},
+        {"name": "Batata vada (potato fritter)", "carbs_g": 20.0},
+        {"name": "Chutneys", "carbs_g": 4.0}
+      ],
+      "total_carbs_g": 48.0,
+      "range_low_g": 42.0,
+      "range_high_g": 54.0,
+      "protein_g": 7.0,
+      "fat_g": 12.0,
+      "estimated_gi": "HIGH",
+      "confidence": 0.81,
+      "source_note": "ICMR-NIN 2017: White bread roll pg. 87; Potato pg. 50."
+    },
+    {
+      "id": "pav_bhaji",
+      "name": "Pav Bhaji",
+      "aliases": [
+        "pavbhaji", "pav bhaaji", "mumbai pav bhaji"
+      ],
+      "serving_description": "2 pav with bhaji — buttered bread rolls with mashed vegetable curry",
+      "serving_size_g": 350,
+      "components": [
+        {"name": "Pav (2 bread rolls)", "carbs_g": 24.0},
+        {"name": "Bhaji (mashed mixed vegetables)", "carbs_g": 34.0}
+      ],
+      "total_carbs_g": 58.0,
+      "range_low_g": 52.0,
+      "range_high_g": 64.0,
+      "protein_g": 10.0,
+      "fat_g": 16.0,
+      "estimated_gi": "HIGH",
+      "confidence": 0.80,
+      "source_note": "ICMR-NIN 2017: Bread roll pg. 87; Mixed vegetable preparation pg. 89."
+    },
+    {
+      "id": "bhel_puri",
+      "name": "Bhel Puri",
+      "aliases": [
+        "bhelpuri", "bhel", "mumbai bhel"
+      ],
+      "serving_description": "1 serving — puffed rice with chutneys, sev, and vegetables",
+      "serving_size_g": 150,
+      "components": [
+        {"name": "Puffed rice (murmura)", "carbs_g": 24.0},
+        {"name": "Sev (fried gram flour noodles)", "carbs_g": 6.0},
+        {"name": "Chutneys and vegetables", "carbs_g": 8.0}
+      ],
+      "total_carbs_g": 38.0,
+      "range_low_g": 32.0,
+      "range_high_g": 44.0,
+      "protein_g": 4.0,
+      "fat_g": 5.0,
+      "estimated_gi": "HIGH",
+      "confidence": 0.75,
+      "source_note": "ICMR-NIN 2017: Puffed rice ref. pg. 29. Street food portion estimates vary significantly."
+    },
+    {
+      "id": "pani_puri",
+      "name": "Pani Puri (6 pieces)",
+      "aliases": [
+        "gol gappa", "golgappa", "panipuri", "puchka", "6 pani puri"
+      ],
+      "serving_description": "6 hollow fried puris filled with spiced water and potato/chickpea filling",
+      "serving_size_g": 150,
+      "components": [
+        {"name": "Fried semolina puris", "carbs_g": 20.0},
+        {"name": "Potato and chickpea filling", "carbs_g": 10.0}
+      ],
+      "total_carbs_g": 30.0,
+      "range_low_g": 24.0,
+      "range_high_g": 36.0,
+      "protein_g": 4.0,
+      "fat_g": 5.0,
+      "estimated_gi": "HIGH",
+      "confidence": 0.74,
+      "source_note": "ICMR-NIN 2017: Semolina ref. pg. 26. Street food — portion estimates vary by vendor."
+    },
+    {
+      "id": "aloo_tikki",
+      "name": "Aloo Tikki",
+      "aliases": [
+        "potato tikki", "aloo chaat", "tikki chaat", "2 aloo tikki"
+      ],
+      "serving_description": "2 pan-fried potato patties with chutney",
+      "serving_size_g": 150,
+      "components": [
+        {"name": "Potato tikki (2 pieces)", "carbs_g": 26.0},
+        {"name": "Chutney", "carbs_g": 4.0}
+      ],
+      "total_carbs_g": 30.0,
+      "range_low_g": 24.0,
+      "range_high_g": 36.0,
+      "protein_g": 4.0,
+      "fat_g": 8.0,
+      "estimated_gi": "HIGH",
+      "confidence": 0.80,
+      "source_note": "ICMR-NIN 2017: Potato pg. 50."
+    },
+    {
+      "id": "gulab_jamun",
+      "name": "Gulab Jamun (2 pieces)",
+      "aliases": [
+        "gulab jamun", "gulab jaman", "2 gulab jamun"
+      ],
+      "serving_description": "2 deep-fried milk solid balls in sugar syrup",
+      "serving_size_g": 80,
+      "components": [
+        {"name": "Gulab jamun in syrup (2 pcs)", "carbs_g": 32.0}
+      ],
+      "total_carbs_g": 32.0,
+      "range_low_g": 28.0,
+      "range_high_g": 36.0,
+      "protein_g": 3.0,
+      "fat_g": 6.0,
+      "estimated_gi": "HIGH",
+      "confidence": 0.86,
+      "source_note": "ICMR-NIN 2017: Indian sweets ref. Table 9 pg. 91."
+    },
+    {
+      "id": "rasgulla",
+      "name": "Rasgulla (2 pieces)",
+      "aliases": [
+        "rasgulla", "roshogolla", "2 rasgullas", "Bengali rasgulla"
+      ],
+      "serving_description": "2 spongy cottage cheese balls in light sugar syrup",
+      "serving_size_g": 100,
+      "components": [
+        {"name": "Rasgulla in syrup (2 pcs)", "carbs_g": 26.0}
+      ],
+      "total_carbs_g": 26.0,
+      "range_low_g": 22.0,
+      "range_high_g": 30.0,
+      "protein_g": 4.0,
+      "fat_g": 2.0,
+      "estimated_gi": "HIGH",
+      "confidence": 0.86,
+      "source_note": "ICMR-NIN 2017: Indian sweets ref. Table 9 pg. 91."
+    },
+    {
+      "id": "kheer",
+      "name": "Kheer",
+      "aliases": [
+        "rice kheer", "chawal ki kheer", "rice pudding", "payasam"
+      ],
+      "serving_description": "1 cup — rice cooked in milk with sugar",
+      "serving_size_g": 200,
+      "components": [
+        {"name": "Rice in milk", "carbs_g": 20.0},
+        {"name": "Sugar", "carbs_g": 12.0},
+        {"name": "Milk solids", "carbs_g": 8.0}
+      ],
+      "total_carbs_g": 40.0,
+      "range_low_g": 34.0,
+      "range_high_g": 46.0,
+      "protein_g": 6.0,
+      "fat_g": 5.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.81,
+      "source_note": "ICMR-NIN 2017: Rice pg. 28; Milk pg. 66; Sugar added."
+    },
+    {
+      "id": "gajar_halwa",
+      "name": "Gajar Halwa",
+      "aliases": [
+        "carrot halwa", "gajar ka halwa", "gajrela"
+      ],
+      "serving_description": "100g — carrot dessert cooked with milk, sugar, and ghee",
+      "serving_size_g": 100,
+      "components": [
+        {"name": "Carrot halwa with milk and sugar", "carbs_g": 28.0}
+      ],
+      "total_carbs_g": 28.0,
+      "range_low_g": 24.0,
+      "range_high_g": 32.0,
+      "protein_g": 3.0,
+      "fat_g": 8.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.80,
+      "source_note": "ICMR-NIN 2017: Carrot ref. Table 4 pg. 52; milk solids."
+    },
+    {
+      "id": "mixed_veg",
+      "name": "Mixed Vegetables",
+      "aliases": [
+        "mix veg", "mixed sabzi", "mixed vegetable curry", "veg sabzi"
+      ],
+      "serving_description": "1 cup — assorted vegetables in light curry",
+      "serving_size_g": 200,
+      "components": [
+        {"name": "Mixed vegetables (beans, carrot, peas)", "carbs_g": 14.0}
+      ],
+      "total_carbs_g": 14.0,
+      "range_low_g": 10.0,
+      "range_high_g": 18.0,
+      "protein_g": 3.0,
+      "fat_g": 4.0,
+      "estimated_gi": "LOW",
+      "confidence": 0.80,
+      "source_note": "ICMR-NIN 2017: Mixed vegetable estimate. Varies significantly by composition."
+    },
+    {
+      "id": "dosa_idli_combo",
+      "name": "Idli Dosa Combo",
+      "aliases": [
+        "idli and dosa", "1 idli 1 dosa", "south indian combo"
+      ],
+      "serving_description": "1 idli + 1 plain dosa",
+      "serving_size_g": 250,
+      "components": [
+        {"name": "Idli (1 piece)", "carbs_g": 15.0},
+        {"name": "Plain dosa", "carbs_g": 42.0}
+      ],
+      "total_carbs_g": 57.0,
+      "range_low_g": 50.0,
+      "range_high_g": 64.0,
+      "protein_g": 9.0,
+      "fat_g": 4.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.85,
+      "source_note": "ICMR-NIN 2017: Combined idli and dosa serving."
+    },
+    {
+      "id": "roti_dal_combo",
+      "name": "Roti with Dal",
+      "aliases": [
+        "2 roti dal", "roti and dal", "chapati dal", "dal roti", "2 chapati with dal"
+      ],
+      "serving_description": "2 whole wheat rotis with 1 cup dal",
+      "serving_size_g": 260,
+      "components": [
+        {"name": "Whole wheat roti (2 pieces)", "carbs_g": 30.0},
+        {"name": "Dal (lentil curry)", "carbs_g": 20.0}
+      ],
+      "total_carbs_g": 50.0,
+      "range_low_g": 44.0,
+      "range_high_g": 56.0,
+      "protein_g": 14.0,
+      "fat_g": 6.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.88,
+      "source_note": "ICMR-NIN 2017: Whole wheat roti pg. 24; Dal pg. 42."
+    },
+    {
+      "id": "roti_sabzi_combo",
+      "name": "Roti with Sabzi",
+      "aliases": [
+        "roti sabzi", "chapati sabzi", "roti and vegetable", "2 roti sabzi"
+      ],
+      "serving_description": "2 whole wheat rotis with 1 cup vegetable curry",
+      "serving_size_g": 260,
+      "components": [
+        {"name": "Whole wheat roti (2 pieces)", "carbs_g": 30.0},
+        {"name": "Vegetable curry", "carbs_g": 14.0}
+      ],
+      "total_carbs_g": 44.0,
+      "range_low_g": 38.0,
+      "range_high_g": 50.0,
+      "protein_g": 8.0,
+      "fat_g": 6.0,
+      "estimated_gi": "MEDIUM",
+      "confidence": 0.84,
+      "source_note": "ICMR-NIN 2017: Roti and mixed vegetable estimate."
+    },
+    {
+      "id": "oats_upma",
+      "name": "Oats Upma",
+      "aliases": [
+        "oatmeal upma", "oats sabzi", "vegetable oats"
+      ],
+      "serving_description": "1 bowl — rolled oats cooked with vegetables in South Indian style",
+      "serving_size_g": 200,
+      "components": [
+        {"name": "Rolled oats", "carbs_g": 26.0},
+        {"name": "Mixed vegetables", "carbs_g": 2.0}
+      ],
+      "total_carbs_g": 28.0,
+      "range_low_g": 24.0,
+      "range_high_g": 32.0,
+      "protein_g": 6.0,
+      "fat_g": 4.0,
+      "estimated_gi": "LOW",
+      "confidence": 0.84,
+      "source_note": "ICMR-NIN 2017: Rolled oats ref. Table 1 pg. 32. GI LOW (~55) — high beta-glucan content."
+    },
+    {
+      "id": "moong_dal_chilla_2",
+      "name": "Moong Dal Chilla (2 pieces)",
+      "aliases": [
+        "moong chilla", "mung bean pancake", "moong dal cheela"
+      ],
+      "serving_description": "2 pan-cooked savory moong dal pancakes",
+      "serving_size_g": 120,
+      "components": [
+        {"name": "Moong dal chilla", "carbs_g": 10.0},
+        {"name": "Moong dal chilla", "carbs_g": 10.0}
+      ],
+      "total_carbs_g": 20.0,
+      "range_low_g": 16.0,
+      "range_high_g": 24.0,
+      "protein_g": 9.0,
+      "fat_g": 3.0,
+      "estimated_gi": "LOW",
+      "confidence": 0.84,
+      "source_note": "ICMR-NIN 2017: Moong dal ref. Table 3 pg. 43."
+    },
+    {
+      "id": "pesarattu_2",
+      "name": "Pesarattu (2 pieces)",
+      "aliases": [
+        "green moong dosa", "pesarattu dosa", "moong dosa"
+      ],
+      "serving_description": "2 Andhra-style whole moong crepes",
+      "serving_size_g": 100,
+      "components": [
+        {"name": "Whole moong pesarattu", "carbs_g": 12.0},
+        {"name": "Whole moong pesarattu", "carbs_g": 12.0}
+      ],
+      "total_carbs_g": 24.0,
+      "range_low_g": 20.0,
+      "range_high_g": 28.0,
+      "protein_g": 8.0,
+      "fat_g": 2.0,
+      "estimated_gi": "LOW",
+      "confidence": 0.81,
+      "source_note": "ICMR-NIN 2017: Whole moong (green gram) ref. pg. 43."
+    },
+    {
+      "id": "tamarind_rice",
+      "name": "Tamarind Rice",
+      "aliases": [
+        "puliyodarai", "pulihora", "tamarind sadam"
+      ],
+      "serving_description": "1 serving — rice cooked with tamarind paste and tempering",
+      "serving_size_g": 200,
+      "components": [
+        {"name": "Tempered rice with tamarind", "carbs_g": 50.0},
+        {"name": "Peanuts and spices", "carbs_g": 5.0}
+      ],
+      "total_carbs_g": 55.0,
+      "range_low_g": 48.0,
+      "range_high_g": 62.0,
+      "protein_g": 6.0,
+      "fat_g": 8.0,
+      "estimated_gi": "HIGH",
+      "confidence": 0.81,
+      "source_note": "ICMR-NIN 2017: Rice base. Tamarind adds minimal carbs."
+    }
+  ],
+  "generic_categories": [
+    {
+      "id": "rice_generic",
+      "name": "Rice (generic serving)",
+      "keywords": ["rice", "chawal", "bhaat", "bhat", "bhath"],
+      "carbs_per_100g_cooked": 28.0,
+      "typical_serving_g": 150,
+      "estimated_total_carbs_g": 42.0,
+      "range_low_g": 30.0,
+      "range_high_g": 55.0,
+      "confidence": 0.60,
+      "note": "Generic estimate for plain cooked rice. Serving size and rice variety vary."
+    },
+    {
+      "id": "roti_generic",
+      "name": "Roti/Chapati (generic)",
+      "keywords": ["roti", "chapati", "chapatti", "phulka", "flatbread"],
+      "carbs_per_piece": 15.0,
+      "typical_pieces": 2,
+      "estimated_total_carbs_g": 30.0,
+      "range_low_g": 20.0,
+      "range_high_g": 40.0,
+      "confidence": 0.62,
+      "note": "Estimate for standard whole wheat roti. Size and thickness vary."
+    },
+    {
+      "id": "dosa_generic",
+      "name": "Dosa (generic)",
+      "keywords": ["dosa", "dose", "dosai"],
+      "estimated_total_carbs_g": 42.0,
+      "range_low_g": 35.0,
+      "range_high_g": 55.0,
+      "confidence": 0.60,
+      "note": "Generic estimate for a standard plain dosa."
+    },
+    {
+      "id": "dal_generic",
+      "name": "Dal (generic)",
+      "keywords": ["dal", "daal", "dhal", "lentil", "lentils"],
+      "estimated_total_carbs_g": 20.0,
+      "range_low_g": 14.0,
+      "range_high_g": 28.0,
+      "confidence": 0.58,
+      "note": "Generic estimate for 1 cup of cooked dal. Type varies significantly."
+    },
+    {
+      "id": "idli_generic",
+      "name": "Idli (generic)",
+      "keywords": ["idli", "idly", "idlis"],
+      "estimated_total_carbs_g": 30.0,
+      "range_low_g": 20.0,
+      "range_high_g": 40.0,
+      "confidence": 0.62,
+      "note": "Estimate for 2 standard idlis."
+    }
+  ]
+}

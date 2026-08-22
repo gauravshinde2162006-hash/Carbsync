@@ -1,0 +1,44 @@
+{
+  "description": "Classic high-risk demonstration scenario for Carb Sync live demo.",
+  "clinical_context": "T1D patient on Regular insulin regimen. Post-walk, near-borderline glucose, active insulin on board, no sufficient carb offset.",
+  "inputs": {
+    "glucose": {
+      "value_mg_dl": 78,
+      "rate_of_change": -1.8,
+      "trend": "FALLING"
+    },
+    "insulin": {
+      "insulin_type": "REGULAR",
+      "dose_units": 4,
+      "minutes_ago": 45
+    },
+    "meal": {
+      "meal_text": "Rajma Chawal",
+      "minutes_ago": 60
+    },
+    "activity": {
+      "activity_type": "WALKING",
+      "duration_minutes": 20,
+      "intensity": "MODERATE",
+      "minutes_ago": 30
+    }
+  },
+  "expected_outputs": {
+    "carb_decomposition": {
+      "status": "success",
+      "total_carbs_g": 66.0,
+      "confidence": 0.91
+    },
+    "risk_assessment": {
+      "risk_level": "HIGH",
+      "minimum_probability": 0.75,
+      "expected_reasons_include": [
+        "approaching low range",
+        "falling",
+        "active",
+        "activity"
+      ]
+    }
+  },
+  "demo_notes": "This scenario is deterministic. Timestamps are computed relative to request time, so it always represents the same clinical state regardless of when the demo runs."
+}
