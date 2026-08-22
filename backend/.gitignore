@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Environment secrets — NEVER commit real credentials
+.env
+*.json.secret
+
+# Firebase service account key — keep out of version control
+serviceAccountKey.json
+*-firebase-adminsdk-*.json
+
+# ML model artifacts (large binary files; store in Cloud Storage)
+models/*.pkl
+models/*.joblib
+
+# Test output
+.pytest_cache/
+htmlcov/
+.coverage
+
+# IDE
+.vscode/
+.idea/
+*.swp

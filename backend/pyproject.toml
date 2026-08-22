@@ -1,0 +1,9 @@
+[tool.pytest.ini_options]
+# Allow `from app.xxx import yyy` to resolve from backend/
+pythonpath = ["."]
+asyncio_mode = "auto"
+testpaths = ["app/tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

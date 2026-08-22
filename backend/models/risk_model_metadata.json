@@ -1,0 +1,22 @@
+{
+  "model_name": "hypoglycemia_risk",
+  "version": "v0-rules-only",
+  "description": "P0 rule-based risk engine. No ML model loaded. ML probability field returns null.",
+  "status": "active",
+  "training_dataset": null,
+  "training_dataset_note": "No ML model trained in P0. Phase 1 target: logistic regression trained on OhioT1DM dataset (University of Ohio, US). IMPORTANT: OhioT1DM is a US dataset — results are NOT clinically validated for Indian T1D patients. This distinction must be communicated clearly in all presentations.",
+  "features_used": [
+    "current_glucose_mg_dl",
+    "glucose_rate_of_change_mg_dl_per_min",
+    "time_since_insulin_minutes",
+    "insulin_type",
+    "recent_insulin_dose_units",
+    "recent_carbs_g",
+    "recent_activity_duration_minutes",
+    "recent_activity_intensity",
+    "hour_of_day"
+  ],
+  "output_notes": "risk_level and reasons are rule-based. probability is a normalized rule score (not a calibrated ML probability). confidence reflects data completeness.",
+  "next_version_target": "v1-logistic-regression",
+  "created": "2026-08-19"
+}
